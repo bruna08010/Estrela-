@@ -5,10 +5,16 @@
     box-sizing: border-box;
 }
 
-body {
-    background: #000;
+html, body {
+    width: 100%;
+    height: 100%;
     overflow: hidden;
-…    color: #aaa;
-    font-size: 11px;
-    margin-top: 8px;
+    background: black;
+    cursor: crosshair;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
 }
